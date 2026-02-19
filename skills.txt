@@ -1,0 +1,22 @@
+python
+java
+c++
+machine learning
+deep learning
+nlp
+sql
+aws
+docker
+kubernetes
+html
+css
+javascript
+react
+node
+linux
+git
+data science
+tensorflow
+pytorch
+networking
+cybersecurity
